@@ -1,13 +1,13 @@
 {
     "edits": {
         "total": 4433,
-        "accepted": 772,
+        "accepted": 773,
         "autoEdits": 3641,
-        "totalApplied": 4413,
+        "totalApplied": 4414,
         "votedDown": 2,
         "failed": 2,
         "cancelled": 15,
-        "open": 1,
+        "open": 0,
         "last24Hours": 0
     },
     "votes": {
@@ -17,7 +17,7 @@
     },
     "addedEntities": {
         "artist": 195,
-        "coverArt": 662,
+        "coverArt": 663,
         "event": 1,
         "label": 19,
         "recording": 1,
